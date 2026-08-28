@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-ink-50 text-ink-800 antialiased;
+  font-family: 'Inter Variable', 'Noto Sans Devanagari', system-ui, sans-serif;
+  font-feature-settings: 'cv11', 'ss01', 'tnum';
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Source Serif 4 Variable', 'Noto Sans Devanagari', Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+:lang(hi) body, [lang='hi'] {
+  font-family: 'Noto Sans Devanagari', 'Inter Variable', system-ui, sans-serif;
+}
+
+::selection {
+  @apply bg-saffron-200 text-ink-900;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.leaflet-container {
+  font-family: 'Inter Variable', system-ui, sans-serif;
+  z-index: 0;
+}
+
+@layer components {
+  .input-base {
+    @apply w-full rounded-lg border border-ink-300 bg-white px-3.5 py-2.5 text-sm text-ink-900 placeholder:text-ink-400 shadow-sm transition-colors focus:border-navy-500 focus:outline-none focus:ring-2 focus:ring-navy-100 disabled:bg-ink-100 disabled:text-ink-500;
+  }
+  .label-base {
+    @apply mb-1.5 block text-[13px] font-medium text-ink-700;
+  }
+  .card-base {
+    @apply rounded-xl border border-ink-200 bg-white shadow-card;
+  }
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-500;
+  }
+  .prose-chat p {
+    @apply mb-2 last:mb-0;
+  }
+  .prose-chat ul {
+    @apply mb-2 list-disc space-y-1 pl-5 last:mb-0;
+  }
+  .prose-chat strong {
+    @apply font-semibold text-ink-900;
+  }
+  .prose-chat ol {
+    @apply mb-2 list-decimal space-y-1 pl-5 last:mb-0;
+  }
+}
+
+/* Range slider */
+input[type='range'] {
+  @apply h-1.5 w-full cursor-pointer appearance-none rounded-full bg-ink-200 accent-navy-600;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  @apply h-4 w-4 rounded-full border-2 border-white bg-navy-600 shadow;
+}
+input[type='range']::-moz-range-thumb {
+  @apply h-4 w-4 rounded-full border-2 border-white bg-navy-600 shadow;
+}
+
+/* Number inputs: hide spinners for cleaner money fields */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body {
+    background: white !important;
+  }
+  nav, footer, .print\:hidden, .no-print {
+    display: none !important;
+  }
+  .print\:block {
+    display: block !important;
+  }
+  .card-base, section {
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+  a[href]::after {
+    content: '';
+  }
+}
+
+/* ---- Government-portal styled landing page ---- */
+.gov-page h1,
+.gov-page h2,
+.gov-page h3,
+.gov-page h4 {
+  font-family: 'Inter Variable', 'Noto Sans Devanagari', system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+.gov-title {
+  @apply relative inline-block pb-2 text-[26px] font-bold text-navy-900 sm:text-[30px];
+}
+.gov-title::after {
+  content: '';
+  @apply absolute bottom-0 left-0 h-[3px] w-14 rounded-full bg-saffron-500;
+}
+.gov-tile {
+  @apply flex h-full flex-col border border-ink-200 bg-white p-5 transition-colors hover:border-navy-300;
+}
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-track {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: ticker 55s linear infinite;
+}
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none; }
+}
+.gov-pattern {
+  background-color: #f2f5fb;
+  background-image: radial-gradient(#c3d1ea 0.8px, transparent 0.8px);
+  background-size: 18px 18px;
+}

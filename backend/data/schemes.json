@@ -1,0 +1,1988 @@
+[
+  {
+    "name_hi": "NSFDC टर्म लोन (सुविधा / उत्कर्ष)",
+    "purpose_hi": "किसी भी व्यवहार्य आय-अर्जक गतिविधि के लिए टर्म लोन — कृषि, लघु उद्योग, सेवाएँ, परिवहन, व्यापार। सुविधा: ₹10 लाख तक की परियोजनाएँ; उत्कर्ष: ₹10–50 लाख।",
+    "women_only": false,
+    "max_amount": 4500000,
+    "amount_note": "Up to 90% of project cost; projects up to ₹50 lakh; loan up to ₹45 lakh",
+    "rate_note": "8% p.a. to beneficiary (Suvidha, up to ₹9 lakh); 9% p.a. (Utkarsh). NSFDC lends to the channel partner at 4–5%.",
+    "rate_min": 8,
+    "rate_max": 9,
+    "tenure_note": "Up to 7 years incl. moratorium (Suvidha: up to 5 years), quarterly/half-yearly instalments",
+    "moratorium_note": "6 months (12 months for plantation / construction activities)",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh (raised from ₹3 lakh w.e.f. 07-01-2026)",
+    "share_note": "NSFDC 90% : SCA/beneficiary 10%",
+    "apply_via": [
+      "State Channelising Agency — OSFDC district office (Odisha)",
+      "Public Sector Banks",
+      "Regional Rural Banks",
+      "PM-SURAJ portal (pmsuraj.dosje.gov.in)"
+    ],
+    "eligibility": [
+      "Belongs to a Scheduled Caste",
+      "Annual family income up to ₹5 lakh",
+      "Cannot apply to NSFDC directly — only through a channel partner"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Income certificate",
+      "Aadhaar / KYC",
+      "Project report & quotations",
+      "Bank passbook"
+    ],
+    "tags": [
+      "business",
+      "term",
+      "manufacturing",
+      "services",
+      "trade",
+      "agriculture",
+      "transport"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/scheme",
+    "confidence": "high",
+    "aliases": [
+      "suvidha",
+      "utkarsh",
+      "term loan",
+      "nsfdc loan"
+    ],
+    "aliases_hi": [
+      "टर्म लोन",
+      "सुविधा",
+      "उत्कर्ष"
+    ],
+    "id": "nsfdc_term_loan",
+    "name": "NSFDC Term Loan (Suvidha / Utkarsh)",
+    "short": "NSFDC Term Loan",
+    "agency": "National Scheduled Castes Finance & Development Corporation",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "business_loan",
+    "purpose": "Term loan for any viable income-generating activity — agriculture & allied, small industry, services, transport, trading. Suvidha covers projects up to ₹10 lakh; Utkarsh covers ₹10–50 lakh.",
+    "amount_note_hi": "परियोजना लागत का 90% तक; ₹50 लाख तक की परियोजनाएँ; ऋण ₹45 लाख तक",
+    "rate_note_hi": "लाभार्थी के लिए 8% प्रति वर्ष (सुविधा, ₹9 लाख तक); 9% प्रति वर्ष (उत्कर्ष)। NSFDC चैनल पार्टनर को 4–5% पर देता है।",
+    "tenure_note_hi": "मोरेटोरियम सहित 7 वर्ष तक (सुविधा: 5 वर्ष तक), त्रैमासिक/अर्धवार्षिक किश्तें",
+    "moratorium_note_hi": "6 महीने (बागान / निर्माण गतिविधियों के लिए 12 महीने)",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक (07-01-2026 से ₹3 लाख से बढ़ाई गई)"
+  },
+  {
+    "name_hi": "NSFDC माइक्रो फाइनेंस योजना",
+    "purpose_hi": "छोटे व्यापार और सूक्ष्म आय-अर्जक गतिविधियों (किराना दुकान, सिलाई, फेरी, डेयरी आदि) के लिए छोटे ऋण — SCA, RRB और सहकारी बैंकों के माध्यम से।",
+    "women_only": false,
+    "max_amount": 125000,
+    "amount_note": "Unit cost up to ₹1.40 lakh; loan up to 90% = ₹1.25 lakh",
+    "rate_note": "6.5% p.a. to beneficiary (NSFDC lends to channel partner at 2.5%)",
+    "rate_min": 6.5,
+    "rate_max": 6.5,
+    "tenure_note": "Up to 3 years, quarterly instalments",
+    "moratorium_note": "3 months",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NSFDC 90%",
+    "apply_via": [
+      "OSFDC district office (Odisha SCA)",
+      "Regional Rural Banks",
+      "Cooperative banks / societies",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "Belongs to a Scheduled Caste",
+      "Annual family income up to ₹5 lakh",
+      "Project cost up to ₹1.40 lakh"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Income certificate",
+      "Aadhaar / KYC",
+      "Simple activity plan"
+    ],
+    "tags": [
+      "micro",
+      "small_business",
+      "trade",
+      "women",
+      "shg"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/scheme",
+    "confidence": "high",
+    "aliases": [
+      "micro finance",
+      "mfs",
+      "micro credit"
+    ],
+    "aliases_hi": [
+      "माइक्रो फाइनेंस",
+      "माइक्रो फ़ाइनेंस",
+      "सूक्ष्म वित्त"
+    ],
+    "id": "nsfdc_micro_finance",
+    "name": "NSFDC Micro Finance Scheme (MFS)",
+    "short": "NSFDC Micro Finance",
+    "agency": "National Scheduled Castes Finance & Development Corporation",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Small loans for petty trade and micro income-generating activities (kirana shop, tailoring, vending, dairy, etc.) routed through SCAs, RRBs and cooperative banks.",
+    "amount_note_hi": "इकाई लागत ₹1.40 लाख तक; ऋण 90% तक = ₹1.25 लाख",
+    "rate_note_hi": "लाभार्थी के लिए 6.5% प्रति वर्ष (NSFDC चैनल पार्टनर को 2.5% पर देता है)",
+    "tenure_note_hi": "3 वर्ष तक, त्रैमासिक किश्तें",
+    "moratorium_note_hi": "3 महीने",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "आजीविका माइक्रोफाइनेंस योजना (AMY)",
+    "purpose_hi": "NBFC-MFI (जैसे अन्नपूर्णा फाइनेंस, अधिकार) के माध्यम से छोटे व्यवसायों के लिए त्वरित, घर-द्वार माइक्रो-फाइनेंस — जब बैंक/SCA मार्ग धीमा या दूर हो।",
+    "women_only": false,
+    "max_amount": 125000,
+    "amount_note": "Up to 90% (max ₹1.25 lakh) of projects costing up to ₹1.40 lakh",
+    "rate_note": "Up to 15% p.a. to beneficiary (MFI channel; NSFDC lends to MFI at 5%) — higher than the SCA route but faster",
+    "rate_min": 12,
+    "rate_max": 15,
+    "tenure_note": "Up to 3 years, quarterly instalments",
+    "moratorium_note": "3 months",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NSFDC 90%",
+    "apply_via": [
+      "Empanelled NBFC-MFIs (branch / field officer)"
+    ],
+    "eligibility": [
+      "Belongs to a Scheduled Caste",
+      "Small / micro business activity"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Aadhaar / KYC",
+      "Income proof"
+    ],
+    "tags": [
+      "micro",
+      "mfi",
+      "fast"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/en/aajeevika-microfinance-yojana",
+    "confidence": "high",
+    "aliases": [
+      "amy",
+      "aajeevika"
+    ],
+    "aliases_hi": [
+      "आजीविका"
+    ],
+    "id": "nsfdc_aajeevika",
+    "name": "Aajeevika Microfinance Yojana (AMY)",
+    "short": "AMY (via NBFC-MFI)",
+    "agency": "NSFDC through RBI-registered NBFC-MFIs",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Prompt, doorstep micro-finance for small businesses delivered through NBFC-MFIs (e.g. Annapurna Finance, Adhikar) when a bank/SCA route is slow or far away.",
+    "amount_note_hi": "₹1.40 लाख तक की परियोजनाओं का 90% तक (अधिकतम ₹1.25 लाख)",
+    "rate_note_hi": "लाभार्थी के लिए 15% प्रति वर्ष तक (MFI चैनल; NSFDC MFI को 5% पर देता है) — SCA मार्ग से महँगा लेकिन तेज़",
+    "tenure_note_hi": "3 वर्ष तक, त्रैमासिक किश्तें",
+    "moratorium_note_hi": "3 महीने",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NSFDC महिला समृद्धि योजना",
+    "purpose_hi": "SC महिला उद्यमियों (व्यक्तिगत या SHG) के लिए सामान्य माइक्रो-फाइनेंस से कम दर पर माइक्रो-फाइनेंस।",
+    "women_only": true,
+    "max_amount": 125000,
+    "amount_note": "Up to 90% of unit cost (unit cost up to ₹1.40 lakh) = ₹1.25 lakh",
+    "rate_note": "6% p.a. to women beneficiaries (legacy window; confirm availability with OSFDC)",
+    "rate_min": 6,
+    "rate_max": 6,
+    "tenure_note": "Up to 3 years",
+    "moratorium_note": "3 months",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NSFDC 90%",
+    "apply_via": [
+      "OSFDC district office",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "SC women only"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Income certificate",
+      "Aadhaar / KYC"
+    ],
+    "tags": [
+      "micro",
+      "women",
+      "shg"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/en/mahila-samriddhi-yojana",
+    "confidence": "medium",
+    "aliases": [
+      "msy",
+      "mahila samriddhi"
+    ],
+    "aliases_hi": [
+      "महिला समृद्धि"
+    ],
+    "id": "nsfdc_mahila_samriddhi",
+    "name": "NSFDC Mahila Samriddhi Yojana (MSY)",
+    "short": "Mahila Samriddhi Yojana",
+    "agency": "NSFDC",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Micro-finance window for SC women entrepreneurs (individually or in SHGs) at a lower rate than the general micro-finance scheme.",
+    "amount_note_hi": "इकाई लागत का 90% तक (इकाई लागत ₹1.40 लाख तक) = ₹1.25 लाख",
+    "rate_note_hi": "महिला लाभार्थियों के लिए 6% प्रति वर्ष (पुरानी विंडो; OSFDC से उपलब्धता की पुष्टि करें)",
+    "tenure_note_hi": "3 वर्ष तक",
+    "moratorium_note_hi": "3 महीने",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NSFDC शिक्षा ऋण योजना (ELS)",
+    "purpose_hi": "भारत या विदेश में मान्यता प्राप्त व्यावसायिक / तकनीकी पाठ्यक्रमों — इंजीनियरिंग, चिकित्सा, विधि, प्रबंधन, CA, PhD — के लिए शिक्षा ऋण।",
+    "women_only": false,
+    "max_amount": 4000000,
+    "amount_note": "Up to ₹40 lakh or 90% of course fee, whichever is lower",
+    "rate_note": "6.5% p.a. to student (0.5% rebate for women under the legacy terms)",
+    "rate_min": 6.5,
+    "rate_max": 6.5,
+    "tenure_note": "Repayment up to 12 years",
+    "moratorium_note": "Course period + 1 year",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "Up to 90% of course fee",
+    "apply_via": [
+      "OSFDC district office",
+      "Public Sector Banks that are NSFDC channel partners",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "SC student with confirmed admission to a recognised professional / technical course"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Income certificate",
+      "Admission letter & fee structure",
+      "Mark sheets",
+      "Aadhaar / KYC",
+      "Passport (abroad)"
+    ],
+    "tags": [
+      "education",
+      "student",
+      "abroad"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/en/educational-loan-scheme",
+    "confidence": "high",
+    "aliases": [
+      "els",
+      "education loan",
+      "educational loan",
+      "study loan"
+    ],
+    "aliases_hi": [
+      "शिक्षा ऋण",
+      "एजुकेशन लोन"
+    ],
+    "id": "nsfdc_education_loan",
+    "name": "NSFDC Educational Loan Scheme (ELS)",
+    "short": "NSFDC Education Loan",
+    "agency": "NSFDC",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "education_loan",
+    "purpose": "Education loan for recognised professional / technical courses in India or abroad — engineering, medicine, law, management, CA, PhD and similar.",
+    "amount_note_hi": "₹40 लाख या पाठ्यक्रम शुल्क का 90%, जो भी कम हो",
+    "rate_note_hi": "विद्यार्थी के लिए 6.5% प्रति वर्ष (पुरानी शर्तों में महिलाओं को 0.5% छूट)",
+    "tenure_note_hi": "पुनर्भुगतान 12 वर्ष तक",
+    "moratorium_note_hi": "पाठ्यक्रम अवधि + 1 वर्ष",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NSFDC उद्यम निधि योजना",
+    "purpose_hi": "सहकारी बैंकों / समितियों और स्मॉल फाइनेंस बैंकों के माध्यम से ₹5 लाख तक की परियोजनाओं के लिए स्व-रोज़गार ऋण।",
+    "women_only": false,
+    "max_amount": 450000,
+    "amount_note": "Up to 90% (max ₹4.5 lakh) of projects up to ₹5 lakh",
+    "rate_note": "12–15% p.a. to beneficiary depending on the channel (cooperative bank vs Small Finance Bank)",
+    "rate_min": 12,
+    "rate_max": 15,
+    "tenure_note": "Up to 5 years incl. moratorium",
+    "moratorium_note": "3 months",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NSFDC 90%",
+    "apply_via": [
+      "Cooperative banks / societies",
+      "Small Finance Banks",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "Belongs to a Scheduled Caste",
+      "Project cost up to ₹5 lakh"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Income proof",
+      "Aadhaar / KYC"
+    ],
+    "tags": [
+      "business",
+      "cooperative"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/en/udyam-nidhi-yojana",
+    "confidence": "medium",
+    "aliases": [
+      "uny",
+      "udyam nidhi"
+    ],
+    "aliases_hi": [
+      "उद्यम निधि"
+    ],
+    "id": "nsfdc_udyam_nidhi",
+    "name": "NSFDC Udyam Nidhi Yojana (UNY)",
+    "short": "Udyam Nidhi Yojana",
+    "agency": "NSFDC via cooperative banks & Small Finance Banks",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "business_loan",
+    "purpose": "Self-employment loans for projects up to ₹5 lakh delivered through cooperative banks / societies and Small Finance Banks.",
+    "amount_note_hi": "₹5 लाख तक की परियोजनाओं का 90% तक (अधिकतम ₹4.5 लाख)",
+    "rate_note_hi": "चैनल के अनुसार लाभार्थी के लिए 12–15% प्रति वर्ष (सहकारी बैंक बनाम स्मॉल फाइनेंस बैंक)",
+    "tenure_note_hi": "मोरेटोरियम सहित 5 वर्ष तक",
+    "moratorium_note_hi": "3 महीने",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NSFDC व्यावसायिक शिक्षा एवं प्रशिक्षण ऋण",
+    "purpose_hi": "सरकार, NSDC या राज्य कौशल मिशन द्वारा संचालित / समर्थित 2 वर्ष तक के व्यावसायिक / कौशल पाठ्यक्रमों के लिए ऋण।",
+    "women_only": false,
+    "max_amount": 400000,
+    "amount_note": "Up to ₹4 lakh covering fees, books, equipment, boarding, insurance",
+    "rate_note": "4% p.a. (3.5% for women)",
+    "rate_min": 3.5,
+    "rate_max": 4,
+    "tenure_note": "Up to 7 years",
+    "moratorium_note": "6 months after course completion or on getting a job, whichever is earlier",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "100% of course cost",
+    "apply_via": [
+      "OSFDC district office"
+    ],
+    "eligibility": [
+      "SC trainee, age up to 50",
+      "Course of up to 2 years"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Income certificate",
+      "Admission proof"
+    ],
+    "tags": [
+      "education",
+      "vocational",
+      "skill"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/en/vocational-education-and-training-loan-scheme",
+    "confidence": "medium",
+    "aliases": [
+      "vetls",
+      "vocational loan"
+    ],
+    "aliases_hi": [],
+    "id": "nsfdc_vetls",
+    "name": "NSFDC Vocational Education & Training Loan",
+    "short": "Vocational Training Loan",
+    "agency": "NSFDC",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "education_loan",
+    "purpose": "Loan for vocational / skill courses of up to 2 years run or supported by Government, NSDC or State Skill Missions.",
+    "amount_note_hi": "₹4 लाख तक — शुल्क, पुस्तकें, उपकरण, आवास, बीमा सहित",
+    "rate_note_hi": "4% प्रति वर्ष (महिलाओं के लिए 3.5%)",
+    "tenure_note_hi": "7 वर्ष तक",
+    "moratorium_note_hi": "पाठ्यक्रम पूरा होने या नौकरी मिलने के 6 महीने बाद, जो पहले हो",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NSFDC कौशल विकास प्रशिक्षण (निःशुल्क)",
+    "purpose_hi": "NSDC-संबद्ध भागीदारों के माध्यम से वजीफे सहित निःशुल्क कौशल प्रशिक्षण, ताकि ऋण लेने से पहले उद्यम शुरू या उन्नत किया जा सके।",
+    "women_only": false,
+    "max_amount": null,
+    "amount_note": "No loan — free training with stipend",
+    "rate_note": "Not applicable",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Course-based",
+    "moratorium_note": "Not applicable",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "",
+    "apply_via": [
+      "NSFDC training partners",
+      "OSFDC district office"
+    ],
+    "eligibility": [
+      "SC candidates, typically age 18–45"
+    ],
+    "documents": [
+      "SC caste certificate",
+      "Aadhaar",
+      "Educational certificates"
+    ],
+    "tags": [
+      "training",
+      "skill"
+    ],
+    "core_scheme": null,
+    "state": null,
+    "source_url": "https://nsfdc.nic.in/skill-development-training-programmes",
+    "confidence": "high",
+    "aliases": [
+      "skill training",
+      "training"
+    ],
+    "aliases_hi": [],
+    "id": "nsfdc_skill_training",
+    "name": "NSFDC Skill Development Training (free)",
+    "short": "Free Skill Training",
+    "agency": "NSFDC with NSDC / sector skill councils",
+    "agency_short": "NSFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "training",
+    "purpose": "Free skill training with stipend through NSDC-affiliated partners so that applicants can start or upgrade an enterprise before taking a loan.",
+    "amount_note_hi": "कोई ऋण नहीं — वजीफे सहित निःशुल्क प्रशिक्षण",
+    "rate_note_hi": "लागू नहीं",
+    "tenure_note_hi": "पाठ्यक्रम-आधारित",
+    "moratorium_note_hi": "लागू नहीं",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NBCFDC व्यक्तिगत ऋण योजना",
+    "purpose_hi": "पिछड़े वर्गों के लिए आय-अर्जक गतिविधियों (कृषि, लघु व्यवसाय, कारीगरी, परिवहन, सेवाएँ) हेतु टर्म लोन। 01-04-2025 से पुरानी टर्म लोन / न्यू स्वर्णिमा योजनाओं का स्थान लिया।",
+    "women_only": false,
+    "max_amount": 2500000,
+    "amount_note": "Up to ₹25 lakh per beneficiary; NBCFDC finances 85% of project cost",
+    "rate_note": "7% p.a. up to ₹1.25 lakh; 8% p.a. from ₹1.25 lakh to ₹25 lakh; 1% timely-payment rebate",
+    "rate_min": 7,
+    "rate_max": 8,
+    "tenure_note": "4 years (up to ₹1.25 lakh) / 7 years (above)",
+    "moratorium_note": "1 quarter (3 months)",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NBCFDC 85% : partner/beneficiary 15%",
+    "apply_via": [
+      "Odisha Backward Classes Finance & Development Co-operative Corporation (OBCFDCC), Bhubaneswar",
+      "Banks / RRBs with NBCFDC agreement",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "OBC / SEBC caste certificate",
+      "Annual family income up to ₹5 lakh"
+    ],
+    "documents": [
+      "OBC caste certificate",
+      "Income certificate",
+      "Aadhaar / KYC",
+      "Project report"
+    ],
+    "tags": [
+      "business",
+      "term",
+      "manufacturing",
+      "services",
+      "trade",
+      "agriculture"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://nbcfdc.gov.in/nbcfdc/web/en/individual-loan-scheme",
+    "confidence": "high",
+    "aliases": [
+      "nbcfdc loan",
+      "obc loan",
+      "individual loan"
+    ],
+    "aliases_hi": [],
+    "id": "nbcfdc_individual_loan",
+    "name": "NBCFDC Individual Loan Scheme",
+    "short": "NBCFDC Individual Loan",
+    "agency": "National Backward Classes Finance & Development Corporation",
+    "agency_short": "NBCFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "OBC"
+    ],
+    "kind": "business_loan",
+    "purpose": "Term loan for income-generating activities (agriculture & allied, small business, artisan work, transport, services) for Backward Classes. Replaced the older Term Loan / New Swarnima schemes from 01-04-2025.",
+    "amount_note_hi": "प्रति लाभार्थी ₹25 लाख तक; NBCFDC परियोजना लागत का 85% वित्त देता है",
+    "rate_note_hi": "₹1.25 लाख तक 7% प्रति वर्ष; ₹1.25 लाख से ₹25 लाख तक 8% प्रति वर्ष; समय पर भुगतान पर 1% छूट",
+    "tenure_note_hi": "4 वर्ष (₹1.25 लाख तक) / 7 वर्ष (उससे अधिक)",
+    "moratorium_note_hi": "1 तिमाही (3 महीने)",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NBCFDC समूह ऋण योजना (SHG)",
+    "purpose_hi": "पिछड़े वर्गों के स्वयं सहायता समूह सदस्यों को आय-अर्जक गतिविधियों के लिए माइक्रो-फाइनेंस (01-04-2025 से माइक्रो फाइनेंस / महिला समृद्धि योजना का स्थान)।",
+    "women_only": false,
+    "max_amount": 125000,
+    "amount_note": "₹1.25 lakh per member; ₹25 lakh per group of up to 20",
+    "rate_note": "7% p.a. via SCA / banks; 16% p.a. via NBFC-MFI",
+    "rate_min": 7,
+    "rate_max": 16,
+    "tenure_note": "3 years",
+    "moratorium_note": "1 quarter",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NBCFDC 90%",
+    "apply_via": [
+      "OBCFDCC (Odisha SCA)",
+      "Banks",
+      "NBFC-MFIs",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "At least 60% of SHG members from Backward Classes"
+    ],
+    "documents": [
+      "OBC certificates of members",
+      "SHG records",
+      "Income proof"
+    ],
+    "tags": [
+      "micro",
+      "shg",
+      "women"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://nbcfdc.gov.in/nbcfdc/web/en/group-loan-scheme",
+    "confidence": "high",
+    "aliases": [
+      "group loan"
+    ],
+    "aliases_hi": [],
+    "id": "nbcfdc_group_loan",
+    "name": "NBCFDC Group Loan Scheme (SHG)",
+    "short": "NBCFDC Group Loan",
+    "agency": "NBCFDC",
+    "agency_short": "NBCFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "OBC"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Micro-finance to Self-Help Group members from Backward Classes for income-generating activities (replaces Micro Finance / Mahila Samriddhi Yojana from 01-04-2025).",
+    "amount_note_hi": "प्रति सदस्य ₹1.25 लाख; 20 सदस्यों तक के समूह के लिए ₹25 लाख",
+    "rate_note_hi": "SCA / बैंकों के माध्यम से 7% प्रति वर्ष; NBFC-MFI के माध्यम से 16% प्रति वर्ष",
+    "tenure_note_hi": "3 वर्ष",
+    "moratorium_note_hi": "1 तिमाही",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NBCFDC शिक्षा ऋण",
+    "purpose_hi": "व्यावसायिक / तकनीकी पाठ्यक्रमों के लिए व्यक्तिगत ऋण योजना का शिक्षा ऋण घटक।",
+    "women_only": false,
+    "max_amount": 2500000,
+    "amount_note": "Up to ₹25 lakh",
+    "rate_note": "8% p.a. (legacy window: 4%, 3.5% for women)",
+    "rate_min": 8,
+    "rate_max": 8,
+    "tenure_note": "Up to 10 years including moratorium",
+    "moratorium_note": "Up to 5 years (course period + grace)",
+    "income_ceiling": 500000,
+    "income_note": "Annual family income up to ₹5 lakh",
+    "share_note": "NBCFDC 85%",
+    "apply_via": [
+      "OBCFDCC (Odisha SCA)",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "OBC student with ≥50% in qualifying exam and admission to an accredited institution"
+    ],
+    "documents": [
+      "OBC certificate",
+      "Income certificate",
+      "Admission letter",
+      "Mark sheets",
+      "Aadhaar / KYC"
+    ],
+    "tags": [
+      "education",
+      "student"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://nbcfdc.gov.in/nbcfdc/web/en/loans-pattern-of-finance",
+    "confidence": "high",
+    "aliases": [],
+    "aliases_hi": [],
+    "id": "nbcfdc_education_loan",
+    "name": "NBCFDC Education Loan",
+    "short": "NBCFDC Education Loan",
+    "agency": "NBCFDC",
+    "agency_short": "NBCFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "OBC"
+    ],
+    "kind": "education_loan",
+    "purpose": "Education loan component of the Individual Loan Scheme for professional / technical courses.",
+    "amount_note_hi": "₹25 लाख तक",
+    "rate_note_hi": "8% प्रति वर्ष (पुरानी विंडो: 4%, महिलाओं के लिए 3.5%)",
+    "tenure_note_hi": "मोरेटोरियम सहित 10 वर्ष तक",
+    "moratorium_note_hi": "5 वर्ष तक (पाठ्यक्रम अवधि + छूट)",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹5 लाख तक"
+  },
+  {
+    "name_hi": "NSTFDC टर्म लोन योजना",
+    "purpose_hi": "अनुसूचित जनजातियों के लिए ₹50 लाख तक की व्यवहार्य आय-अर्जक परियोजनाओं हेतु टर्म लोन।",
+    "women_only": false,
+    "max_amount": 4500000,
+    "amount_note": "Up to 90% of unit cost; projects up to ₹50 lakh",
+    "rate_note": "6% p.a. up to ₹5 lakh; 8% p.a. for ₹5–10 lakh; 10% p.a. above ₹10 lakh",
+    "rate_min": 6,
+    "rate_max": 10,
+    "tenure_note": "Up to 5 years including moratorium, quarterly instalments",
+    "moratorium_note": "Included within the 5-year term",
+    "income_ceiling": 300000,
+    "income_note": "Annual family income up to ₹3 lakh",
+    "share_note": "NSTFDC 90%; promoter contribution 0–5% by slab",
+    "apply_via": [
+      "OSFDC district office (SCA for NSTFDC in Odisha)",
+      "Banks under NSTFDC refinance"
+    ],
+    "eligibility": [
+      "ST applicant living in the state where the tribe is notified",
+      "Annual family income up to ₹3 lakh"
+    ],
+    "documents": [
+      "ST certificate",
+      "Income certificate",
+      "Project report",
+      "Aadhaar / KYC"
+    ],
+    "tags": [
+      "business",
+      "term",
+      "manufacturing",
+      "services",
+      "trade",
+      "agriculture"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://nstfdc.tribal.gov.in/frm_term_loan.aspx",
+    "confidence": "high",
+    "aliases": [
+      "nstfdc loan",
+      "st loan",
+      "tribal loan"
+    ],
+    "aliases_hi": [],
+    "id": "nstfdc_term_loan",
+    "name": "NSTFDC Term Loan Scheme",
+    "short": "NSTFDC Term Loan",
+    "agency": "National Scheduled Tribes Finance & Development Corporation",
+    "agency_short": "NSTFDC",
+    "ministry": "Ministry of Tribal Affairs",
+    "categories": [
+      "ST"
+    ],
+    "kind": "business_loan",
+    "purpose": "Term loan for viable income-generating projects for Scheduled Tribes — projects costing up to ₹50 lakh.",
+    "amount_note_hi": "इकाई लागत का 90% तक; ₹50 लाख तक की परियोजनाएँ",
+    "rate_note_hi": "₹5 लाख तक 6% प्रति वर्ष; ₹5–10 लाख पर 8% प्रति वर्ष; ₹10 लाख से ऊपर 10% प्रति वर्ष",
+    "tenure_note_hi": "मोरेटोरियम सहित 5 वर्ष तक, त्रैमासिक किश्तें",
+    "moratorium_note_hi": "5 वर्ष की अवधि में शामिल",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹3 लाख तक"
+  },
+  {
+    "name_hi": "आदिवासी महिला सशक्तिकरण योजना (AMSY)",
+    "purpose_hi": "अनुसूचित जनजाति की महिलाओं की आर्थिक गतिविधियों के लिए केवल 4% ब्याज पर रियायती ऋण।",
+    "women_only": true,
+    "max_amount": 180000,
+    "amount_note": "Unit cost up to ₹2 lakh; NSTFDC loan up to 90% = ₹1.8 lakh",
+    "rate_note": "4% p.a. to beneficiary",
+    "rate_min": 4,
+    "rate_max": 4,
+    "tenure_note": "Up to 5 years incl. moratorium",
+    "moratorium_note": "Included within the term",
+    "income_ceiling": 300000,
+    "income_note": "Annual family income up to ₹3 lakh",
+    "share_note": "NSTFDC 90%; promoter contribution not insisted",
+    "apply_via": [
+      "OSFDC district office"
+    ],
+    "eligibility": [
+      "ST women only"
+    ],
+    "documents": [
+      "ST certificate",
+      "Income certificate",
+      "Aadhaar / KYC"
+    ],
+    "tags": [
+      "micro",
+      "women"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://nstfdc.tribal.gov.in/frm_amsy.aspx",
+    "confidence": "high",
+    "aliases": [
+      "amsy",
+      "adivasi mahila"
+    ],
+    "aliases_hi": [
+      "आदिवासी महिला"
+    ],
+    "id": "nstfdc_amsy",
+    "name": "Adivasi Mahila Sashaktikaran Yojana (AMSY)",
+    "short": "AMSY (ST women)",
+    "agency": "NSTFDC",
+    "agency_short": "NSTFDC",
+    "ministry": "Ministry of Tribal Affairs",
+    "categories": [
+      "ST"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Concessional loan for economic activities by Scheduled Tribe women at just 4% interest.",
+    "amount_note_hi": "इकाई लागत ₹2 लाख तक; NSTFDC ऋण 90% तक = ₹1.8 लाख",
+    "rate_note_hi": "लाभार्थी के लिए 4% प्रति वर्ष",
+    "tenure_note_hi": "मोरेटोरियम सहित 5 वर्ष तक",
+    "moratorium_note_hi": "अवधि में शामिल",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹3 लाख तक"
+  },
+  {
+    "name_hi": "NSTFDC स्वयं सहायता समूहों हेतु सूक्ष्म ऋण योजना",
+    "purpose_hi": "मौजूदा लाभ-अर्जक स्वयं सहायता समूहों के ST सदस्यों द्वारा आय सृजन के लिए सूक्ष्म ऋण।",
+    "women_only": false,
+    "max_amount": 50000,
+    "amount_note": "₹50,000 per member; up to ₹5 lakh per SHG",
+    "rate_note": "6% p.a. to beneficiary",
+    "rate_min": 6,
+    "rate_max": 6,
+    "tenure_note": "Up to 4 years",
+    "moratorium_note": "6 months",
+    "income_ceiling": 300000,
+    "income_note": "Annual family income up to ₹3 lakh per member",
+    "share_note": "Up to 100%",
+    "apply_via": [
+      "OSFDC district office"
+    ],
+    "eligibility": [
+      "Existing profit-making SHG with ST members"
+    ],
+    "documents": [
+      "ST certificates of members",
+      "SHG records"
+    ],
+    "tags": [
+      "micro",
+      "shg"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://nstfdc.tribal.gov.in/frm_mcs.aspx",
+    "confidence": "high",
+    "aliases": [
+      "mcs"
+    ],
+    "aliases_hi": [],
+    "id": "nstfdc_micro_credit",
+    "name": "NSTFDC Micro Credit Scheme for SHGs",
+    "short": "NSTFDC SHG Micro Credit",
+    "agency": "NSTFDC",
+    "agency_short": "NSTFDC",
+    "ministry": "Ministry of Tribal Affairs",
+    "categories": [
+      "ST"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Micro credit for income generation by ST members of existing profit-making Self-Help Groups.",
+    "amount_note_hi": "प्रति सदस्य ₹50,000; प्रति SHG ₹5 लाख तक",
+    "rate_note_hi": "लाभार्थी के लिए 6% प्रति वर्ष",
+    "tenure_note_hi": "4 वर्ष तक",
+    "moratorium_note_hi": "6 महीने",
+    "income_note_hi": "प्रति सदस्य वार्षिक पारिवारिक आय ₹3 लाख तक"
+  },
+  {
+    "name_hi": "आदिवासी शिक्षा ऋण योजना (ASRY)",
+    "purpose_hi": "भारत में अनुमोदित संस्थानों में व्यावसायिक / तकनीकी पाठ्यक्रमों (PhD सहित) के लिए ST विद्यार्थियों हेतु शिक्षा ऋण।",
+    "women_only": false,
+    "max_amount": 1000000,
+    "amount_note": "Up to ₹10 lakh per family (India only)",
+    "rate_note": "6% p.a. to student",
+    "rate_min": 6,
+    "rate_max": 6,
+    "tenure_note": "Within 5 years including moratorium",
+    "moratorium_note": "Course period + 1 year, or 6 months after employment",
+    "income_ceiling": 300000,
+    "income_note": "Annual family income up to ₹3 lakh",
+    "share_note": "Up to 90% of course cost",
+    "apply_via": [
+      "OSFDC district office"
+    ],
+    "eligibility": [
+      "ST student admitted to an approved course"
+    ],
+    "documents": [
+      "ST certificate",
+      "Income certificate",
+      "Admission letter",
+      "Mark sheets"
+    ],
+    "tags": [
+      "education",
+      "student"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://nstfdc.tribal.gov.in/frm_asry.aspx",
+    "confidence": "high",
+    "aliases": [
+      "asry"
+    ],
+    "aliases_hi": [],
+    "id": "nstfdc_asry",
+    "name": "Adivasi Shiksha Rrinn Yojana (ASRY) — Education Loan",
+    "short": "ASRY Education Loan",
+    "agency": "NSTFDC",
+    "agency_short": "NSTFDC",
+    "ministry": "Ministry of Tribal Affairs",
+    "categories": [
+      "ST"
+    ],
+    "kind": "education_loan",
+    "purpose": "Education loan for ST students in professional / technical courses (including PhD) at approved institutions in India.",
+    "amount_note_hi": "प्रति परिवार ₹10 लाख तक (केवल भारत)",
+    "rate_note_hi": "विद्यार्थी के लिए 6% प्रति वर्ष",
+    "tenure_note_hi": "मोरेटोरियम सहित 5 वर्ष के भीतर",
+    "moratorium_note_hi": "पाठ्यक्रम अवधि + 1 वर्ष, या नौकरी के 6 महीने बाद",
+    "income_note_hi": "वार्षिक पारिवारिक आय ₹3 लाख तक"
+  },
+  {
+    "name_hi": "NSKFDC सामान्य टर्म लोन (सफाई कर्मचारी)",
+    "purpose_hi": "सफाई कर्मचारियों, हाथ से मैला उठाने वालों, कचरा बीनने वालों और उनके आश्रितों के लिए किसी भी आय-अर्जक गतिविधि हेतु ऋण — कोई आय सीमा नहीं।",
+    "women_only": false,
+    "max_amount": 1500000,
+    "amount_note": "Up to ₹15 lakh (90% of unit cost)",
+    "rate_note": "8% p.a. up to ₹10 lakh; 9% p.a. for ₹10–15 lakh",
+    "rate_min": 8,
+    "rate_max": 9,
+    "tenure_note": "Up to 10 years",
+    "moratorium_note": "6 months after a 4-month implementation period",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "NSKFDC 90%",
+    "apply_via": [
+      "OSFDC district office",
+      "RRBs / PSBs with NSKFDC agreement",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "Safai Karamchari / manual scavenger / waste picker or dependant (occupation certificate)"
+    ],
+    "documents": [
+      "Occupation certificate from competent authority",
+      "Aadhaar / KYC",
+      "Project report"
+    ],
+    "tags": [
+      "business",
+      "term"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://nskfdc.nic.in/en/content/schemes-programmes/loan-schemes",
+    "confidence": "high",
+    "aliases": [
+      "nskfdc",
+      "safai karamchari"
+    ],
+    "aliases_hi": [],
+    "id": "nskfdc_term_loan",
+    "name": "NSKFDC General Term Loan (Safai Karamcharis)",
+    "short": "NSKFDC Term Loan",
+    "agency": "National Safai Karamcharis Finance & Development Corporation",
+    "agency_short": "NSKFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SK"
+    ],
+    "kind": "business_loan",
+    "purpose": "Loans for any viable income-generating activity for Safai Karamcharis, manual scavengers, waste pickers and their dependants — no income ceiling.",
+    "amount_note_hi": "₹15 लाख तक (इकाई लागत का 90%)",
+    "rate_note_hi": "₹10 लाख तक 8% प्रति वर्ष; ₹10–15 लाख पर 9% प्रति वर्ष",
+    "tenure_note_hi": "10 वर्ष तक",
+    "moratorium_note_hi": "4 महीने की कार्यान्वयन अवधि के बाद 6 महीने",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "NMDFC टर्म लोन (अल्पसंख्यक)",
+    "purpose_hi": "अधिसूचित अल्पसंख्यकों के लिए क्रेडिट लाइन 1 (आय ≤ ₹3 लाख) और क्रेडिट लाइन 2 (आय ≤ ₹8 लाख) के अंतर्गत स्व-रोज़गार ऋण।",
+    "women_only": false,
+    "max_amount": 3000000,
+    "amount_note": "Credit Line 1: up to ₹20 lakh; Credit Line 2: up to ₹30 lakh",
+    "rate_note": "6% p.a. (CL-1); 8% men / 6% women (CL-2)",
+    "rate_min": 6,
+    "rate_max": 8,
+    "tenure_note": "5 years",
+    "moratorium_note": "6 months",
+    "income_ceiling": 800000,
+    "income_note": "₹3 lakh (CL-1) / ₹8 lakh (CL-2)",
+    "share_note": "NMDFC 90 : SCA 5 : beneficiary 5",
+    "apply_via": [
+      "State Channelising Agency",
+      "Milan portal (milannmdfc.org)"
+    ],
+    "eligibility": [
+      "Notified minority community",
+      "Income within the credit-line limit"
+    ],
+    "documents": [
+      "Minority certificate / declaration",
+      "Income certificate",
+      "Aadhaar / KYC",
+      "Project report"
+    ],
+    "tags": [
+      "business",
+      "term"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://nmdfc.org/nmdfcschemes",
+    "confidence": "high",
+    "aliases": [
+      "nmdfc",
+      "minority loan"
+    ],
+    "aliases_hi": [],
+    "id": "nmdfc_term_loan",
+    "name": "NMDFC Term Loan (Minorities)",
+    "short": "NMDFC Term Loan",
+    "agency": "National Minorities Development & Finance Corporation",
+    "agency_short": "NMDFC",
+    "ministry": "Ministry of Minority Affairs",
+    "categories": [
+      "MINORITY"
+    ],
+    "kind": "business_loan",
+    "purpose": "Self-employment loans for notified minorities (Muslim, Christian, Sikh, Buddhist, Parsi, Jain) under Credit Line 1 (income ≤ ₹3 lakh) and Credit Line 2 (income ≤ ₹8 lakh).",
+    "amount_note_hi": "क्रेडिट लाइन 1: ₹20 लाख तक; क्रेडिट लाइन 2: ₹30 लाख तक",
+    "rate_note_hi": "6% प्रति वर्ष (CL-1); 8% पुरुष / 6% महिला (CL-2)",
+    "tenure_note_hi": "5 वर्ष",
+    "moratorium_note_hi": "6 महीने",
+    "income_note_hi": "₹3 लाख (CL-1) / ₹8 लाख (CL-2)"
+  },
+  {
+    "name_hi": "दिव्यांगजन स्वावलंबन योजना",
+    "purpose_hi": "40%+ दिव्यांगता वाले व्यक्तियों के लिए स्लैब के अनुसार 5–9% ब्याज पर ₹50 लाख तक स्व-रोज़गार ऋण।",
+    "women_only": false,
+    "max_amount": 5000000,
+    "amount_note": "Up to ₹50 lakh per unit",
+    "rate_note": "5% (< ₹50,000) to 9% (₹30–50 lakh); 1% rebate for women",
+    "rate_min": 5,
+    "rate_max": 9,
+    "tenure_note": "Up to 10 years",
+    "moratorium_note": "As per SCA",
+    "income_ceiling": null,
+    "income_note": "No income ceiling stated",
+    "share_note": "",
+    "apply_via": [
+      "State Channelising Agency",
+      "Partner PSBs / RRBs"
+    ],
+    "eligibility": [
+      "40%+ disability (UDID)",
+      "Age 18+"
+    ],
+    "documents": [
+      "UDID / disability certificate",
+      "Aadhaar / KYC",
+      "Project report"
+    ],
+    "tags": [
+      "business",
+      "pwd"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://www.govtschemes.in/divyangjan-swavalamban-scheme",
+    "confidence": "medium",
+    "aliases": [
+      "ndfdc",
+      "divyang",
+      "pwd loan"
+    ],
+    "aliases_hi": [
+      "स्वावलंबन",
+      "दिव्यांग"
+    ],
+    "id": "ndfdc_swavalamban",
+    "name": "Divyangjan Swavalamban Yojana (PwD)",
+    "short": "Divyangjan Swavalamban",
+    "agency": "National Divyangjan Finance & Development Corporation",
+    "agency_short": "NDFDC",
+    "ministry": "Ministry of Social Justice & Empowerment (DEPwD)",
+    "categories": [
+      "PWD"
+    ],
+    "kind": "business_loan",
+    "purpose": "Self-employment loans up to ₹50 lakh for persons with 40%+ disability at 5–9% interest by slab.",
+    "amount_note_hi": "प्रति इकाई ₹50 लाख तक",
+    "rate_note_hi": "5% (₹50,000 से कम) से 9% (₹30–50 लाख) तक; महिलाओं के लिए 1% छूट",
+    "tenure_note_hi": "10 वर्ष तक",
+    "moratorium_note_hi": "SCA के अनुसार",
+    "income_note_hi": "कोई आय सीमा नहीं बताई गई"
+  },
+  {
+    "name_hi": "प्रधानमंत्री मुद्रा योजना",
+    "purpose_hi": "गैर-कृषि सूक्ष्म उद्यमों के लिए बिना गारंटी ऋण: शिशु (₹50,000 तक), किशोर (₹50,000–5 लाख), तरुण (₹5–10 लाख), तरुण प्लस (₹10–20 लाख)।",
+    "women_only": false,
+    "max_amount": 2000000,
+    "amount_note": "Up to ₹20 lakh (Tarun Plus); most loans are Shishu/Kishore",
+    "rate_note": "Bank's rate per RBI guidelines (no concessional cap); CGFMU guarantee",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Typically up to 5–7 years (lender decides)",
+    "moratorium_note": "Lender decides",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "Lender-determined margin",
+    "apply_via": [
+      "Any bank / RRB / SFB / NBFC / MFI branch",
+      "udyamimitra.in",
+      "JanSamarth portal"
+    ],
+    "eligibility": [
+      "Any individual with a viable non-farm income activity",
+      "No caste or income condition"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Business proof / Udyam registration",
+      "Quotations / business plan"
+    ],
+    "tags": [
+      "business",
+      "micro",
+      "general",
+      "no_income_cap"
+    ],
+    "core_scheme": null,
+    "state": null,
+    "source_url": "https://www.mudra.org.in/",
+    "confidence": "high",
+    "aliases": [
+      "mudra",
+      "pmmy",
+      "shishu",
+      "kishore",
+      "tarun"
+    ],
+    "aliases_hi": [
+      "मुद्रा",
+      "शिशु",
+      "किशोर",
+      "तरुण"
+    ],
+    "id": "pm_mudra",
+    "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+    "short": "MUDRA Loan",
+    "agency": "MUDRA Ltd (SIDBI) via banks, RRBs, SFBs, NBFCs, MFIs",
+    "agency_short": "MUDRA",
+    "ministry": "Ministry of Finance",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "business_loan",
+    "purpose": "Collateral-free loans for non-farm micro enterprises: Shishu (up to ₹50,000), Kishore (₹50,000–5 lakh), Tarun (₹5–10 lakh), Tarun Plus (₹10–20 lakh for borrowers who repaid a Tarun loan).",
+    "amount_note_hi": "₹20 लाख तक (तरुण प्लस); अधिकांश ऋण शिशु/किशोर",
+    "rate_note_hi": "RBI दिशानिर्देशों के अनुसार बैंक की दर (कोई रियायती सीमा नहीं); CGFMU गारंटी",
+    "tenure_note_hi": "आम तौर पर 5–7 वर्ष तक (ऋणदाता तय करता है)",
+    "moratorium_note_hi": "ऋणदाता तय करता है",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "स्टैंड-अप इंडिया",
+    "purpose_hi": "SC/ST और महिला उद्यमियों के नए (ग्रीनफील्ड) उद्यमों के लिए ₹10 लाख से ₹1 करोड़ तक बैंक ऋण। मूल योजना मार्च 2025 में समाप्त; मार्च 2026 में नया संस्करण घोषित — बैंक से वर्तमान स्थिति जाँचें।",
+    "women_only": false,
+    "max_amount": 10000000,
+    "amount_note": "₹10 lakh to ₹1 crore composite loan",
+    "rate_note": "Bank's lowest applicable rate, capped at MCLR + 3% + tenor premium",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Up to 7 years",
+    "moratorium_note": "Up to 18 months",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "Bank up to 85%; margin up to 15% (NSTFDC gives 15% margin money to STs)",
+    "apply_via": [
+      "Bank branch",
+      "standupmitra.in",
+      "Lead District Manager"
+    ],
+    "eligibility": [
+      "SC/ST or woman entrepreneur, age 18+",
+      "First-time (greenfield) enterprise",
+      "Not a defaulter"
+    ],
+    "documents": [
+      "Caste certificate (SC/ST)",
+      "Identity / address proof",
+      "Project report"
+    ],
+    "tags": [
+      "business",
+      "large",
+      "women",
+      "no_income_cap"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://www.standupmitra.in/",
+    "confidence": "medium",
+    "aliases": [
+      "standup india",
+      "stand up india"
+    ],
+    "aliases_hi": [
+      "स्टैंड-अप",
+      "स्टैंड अप",
+      "स्टैंडअप"
+    ],
+    "id": "stand_up_india",
+    "name": "Stand-Up India",
+    "short": "Stand-Up India",
+    "agency": "SIDBI via scheduled commercial banks",
+    "agency_short": "SIDBI",
+    "ministry": "Ministry of Finance",
+    "categories": [
+      "SC",
+      "ST",
+      "WOMEN"
+    ],
+    "kind": "business_loan",
+    "purpose": "Bank loans of ₹10 lakh to ₹1 crore for greenfield (first-time) enterprises by SC/ST and women entrepreneurs. The original scheme closed in March 2025; a revamped version was announced in March 2026 — check current status with your bank.",
+    "amount_note_hi": "₹10 लाख से ₹1 करोड़ तक समग्र ऋण",
+    "rate_note_hi": "बैंक की न्यूनतम लागू दर, अधिकतम MCLR + 3% + अवधि प्रीमियम",
+    "tenure_note_hi": "7 वर्ष तक",
+    "moratorium_note_hi": "18 महीने तक",
+    "income_note_hi": "कोई आय सीमा नहीं",
+    "status_uncertain": true
+  },
+  {
+    "name_hi": "प्रधानमंत्री रोज़गार सृजन कार्यक्रम (PMEGP)",
+    "purpose_hi": "नए सूक्ष्म उद्यमों के लिए पूँजी सब्सिडी: SC/ST/OBC/महिला/अल्पसंख्यक आदि के लिए 25% (शहरी) / 35% (ग्रामीण); सामान्य वर्ग के लिए 15% / 25%। परियोजना लागत ₹50 लाख (विनिर्माण) / ₹20 लाख (सेवा) तक।",
+    "women_only": false,
+    "max_amount": 5000000,
+    "amount_note": "Project cost up to ₹50 lakh (manufacturing) / ₹20 lakh (service)",
+    "rate_note": "Bank's normal rate; subsidy is on capital, not interest",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "3–7 years after moratorium",
+    "moratorium_note": "Typically up to 6 months (bank decides)",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "Beneficiary contribution 5% (special category) / 10% (general); subsidy 15–35%",
+    "apply_via": [
+      "kviconline.gov.in PMEGP e-portal (mandatory)",
+      "KVIC / KVIB / DIC office",
+      "Bank branch"
+    ],
+    "eligibility": [
+      "Age 18+",
+      "New unit only",
+      "VIII pass for projects above ₹10 lakh (manufacturing) / ₹5 lakh (service)",
+      "Mandatory EDP training"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Caste / special-category certificate for higher subsidy",
+      "Project report",
+      "Educational certificate",
+      "Rural-area certificate (if applicable)"
+    ],
+    "tags": [
+      "business",
+      "subsidy",
+      "manufacturing",
+      "services",
+      "no_income_cap"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://www.kviconline.gov.in/pmegpeportal/",
+    "confidence": "high",
+    "aliases": [
+      "pmegp",
+      "kvic subsidy"
+    ],
+    "aliases_hi": [
+      "रोज़गार सृजन",
+      "रोजगार सृजन"
+    ],
+    "id": "pmegp",
+    "name": "PM Employment Generation Programme (PMEGP)",
+    "short": "PMEGP subsidy",
+    "agency": "KVIC with KVIB / DIC; loans by banks",
+    "agency_short": "KVIC",
+    "ministry": "Ministry of MSME",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "subsidy",
+    "purpose": "Credit-linked capital subsidy for new micro enterprises: 25% (urban) / 35% (rural) of project cost for SC/ST/OBC/women/minorities and other special categories, 15% / 25% for general category. Project cost up to ₹50 lakh (manufacturing) / ₹20 lakh (services).",
+    "amount_note_hi": "परियोजना लागत ₹50 लाख (विनिर्माण) / ₹20 लाख (सेवा) तक",
+    "rate_note_hi": "बैंक की सामान्य दर; सब्सिडी पूँजी पर है, ब्याज पर नहीं",
+    "tenure_note_hi": "मोरेटोरियम के बाद 3–7 वर्ष",
+    "moratorium_note_hi": "आम तौर पर 6 महीने तक (बैंक तय करता है)",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "पीएम विश्वकर्मा",
+    "purpose_hi": "18 पारंपरिक व्यवसायों (बढ़ई, लोहार, कुम्हार, मोची, दर्जी, राजमिस्त्री, नाई, बुनकर, सुनार आदि) के कारीगरों के लिए: 5% ब्याज पर ₹1 लाख फिर ₹2 लाख बिना गारंटी ऋण, ₹15,000 टूलकिट वाउचर और सवैतनिक प्रशिक्षण।",
+    "women_only": false,
+    "max_amount": 300000,
+    "amount_note": "₹1 lakh (18 months) + ₹2 lakh (30 months)",
+    "rate_note": "5% p.a. fixed (Govt bears 8% subvention)",
+    "rate_min": 5,
+    "rate_max": 5,
+    "tenure_note": "18 months / 30 months",
+    "moratorium_note": "None",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "100% collateral-free",
+    "apply_via": [
+      "Common Service Centre (Aadhaar biometric)",
+      "pmvishwakarma.gov.in"
+    ],
+    "eligibility": [
+      "Self-employed artisan in one of the 18 trades, age 18+",
+      "No PMEGP / SVANidhi / MUDRA loan in last 5 years",
+      "Not a government employee family"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Mobile",
+      "Bank account",
+      "Ration card"
+    ],
+    "tags": [
+      "artisan",
+      "handicraft",
+      "micro",
+      "no_income_cap"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://pmvishwakarma.gov.in/",
+    "confidence": "high",
+    "aliases": [
+      "vishwakarma",
+      "artisan loan"
+    ],
+    "aliases_hi": [
+      "विश्वकर्मा"
+    ],
+    "id": "pm_vishwakarma",
+    "name": "PM Vishwakarma",
+    "short": "PM Vishwakarma",
+    "agency": "Ministry of MSME via banks / MFIs",
+    "agency_short": "MSME",
+    "ministry": "Ministry of MSME",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "business_loan",
+    "purpose": "For artisans in 18 traditional trades (carpenter, blacksmith, potter, cobbler, tailor, mason, barber, weaver, goldsmith, etc.): collateral-free loan of ₹1 lakh then ₹2 lakh at 5% interest, plus ₹15,000 toolkit voucher and paid training.",
+    "amount_note_hi": "₹1 लाख (18 महीने) + ₹2 लाख (30 महीने)",
+    "rate_note_hi": "5% प्रति वर्ष निश्चित (सरकार 8% सब्सिडी वहन करती है)",
+    "tenure_note_hi": "18 महीने / 30 महीने",
+    "moratorium_note_hi": "कोई नहीं",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "पीएम स्वनिधि (रेहड़ी-पटरी विक्रेता)",
+    "purpose_hi": "शहरी रेहड़ी-पटरी विक्रेताओं के लिए ₹15,000 → ₹25,000 → ₹50,000 की किश्तों में कार्यशील पूँजी ऋण, ब्याज सब्सिडी और डिजिटल भुगतान कैशबैक सहित।",
+    "women_only": false,
+    "max_amount": 50000,
+    "amount_note": "₹15,000 / ₹25,000 / ₹50,000 tranches",
+    "rate_note": "Bank rate with 7% p.a. interest subsidy on timely repayment",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "12 / 18 / 36 months",
+    "moratorium_note": "None",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "100% collateral-free",
+    "apply_via": [
+      "pmsvanidhi.mohua.gov.in",
+      "Common Service Centre",
+      "Bank / MFI"
+    ],
+    "eligibility": [
+      "Street vendor with Certificate of Vending / ULB letter of recommendation"
+    ],
+    "documents": [
+      "Aadhaar",
+      "Vending certificate / ID",
+      "Bank account"
+    ],
+    "tags": [
+      "micro",
+      "vendor",
+      "trade",
+      "no_income_cap"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://pmsvanidhi.mohua.gov.in/",
+    "confidence": "high",
+    "aliases": [
+      "svanidhi",
+      "street vendor"
+    ],
+    "aliases_hi": [
+      "स्वनिधि"
+    ],
+    "id": "pm_svanidhi",
+    "name": "PM SVANidhi (street vendors)",
+    "short": "PM SVANidhi",
+    "agency": "Ministry of Housing & Urban Affairs via banks / MFIs",
+    "agency_short": "MoHUA",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "micro_credit",
+    "purpose": "Working-capital loans for urban street vendors in tranches of ₹15,000 → ₹25,000 → ₹50,000 with interest subsidy and digital-payment cashback.",
+    "amount_note_hi": "₹15,000 / ₹25,000 / ₹50,000 की किश्तें",
+    "rate_note_hi": "समय पर भुगतान पर 7% प्रति वर्ष ब्याज सब्सिडी सहित बैंक दर",
+    "tenure_note_hi": "12 / 18 / 36 महीने",
+    "moratorium_note_hi": "कोई नहीं",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "पीएम-विद्यालक्ष्मी",
+    "purpose_hi": "शीर्ष संस्थानों में प्रवेश हेतु बिना गारंटी बैंक शिक्षा ऋण; ₹7.5 लाख तक 75% क्रेडिट गारंटी और ₹8 लाख तक पारिवारिक आय पर ₹10 लाख तक के ऋण पर मोरेटोरियम के दौरान 3% ब्याज सब्सिडी।",
+    "women_only": false,
+    "max_amount": 1000000,
+    "amount_note": "Full course cost; subvention on loans up to ₹10 lakh",
+    "rate_note": "Bank rate minus 3% subvention during moratorium (income ≤ ₹8 lakh)",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Up to 15 years (IBA model)",
+    "moratorium_note": "Course period + 1 year",
+    "income_ceiling": 800000,
+    "income_note": "₹8 lakh for subvention; no ceiling for the loan itself",
+    "share_note": "",
+    "apply_via": [
+      "PM-Vidyalaxmi / Vidya Lakshmi portal (vidyalakshmi.co.in)",
+      "Bank branch"
+    ],
+    "eligibility": [
+      "Admission to a Quality Higher Education Institution (NIRF-ranked)"
+    ],
+    "documents": [
+      "Admission letter",
+      "Fee structure",
+      "Income certificate",
+      "Mark sheets",
+      "Aadhaar / KYC"
+    ],
+    "tags": [
+      "education",
+      "student",
+      "general"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://www.vidyalakshmi.co.in/",
+    "confidence": "high",
+    "aliases": [
+      "vidyalaxmi",
+      "vidya lakshmi"
+    ],
+    "aliases_hi": [
+      "विद्यालक्ष्मी",
+      "विद्या लक्ष्मी"
+    ],
+    "id": "pm_vidyalaxmi",
+    "name": "PM-Vidyalaxmi (education loan guarantee & subvention)",
+    "short": "PM-Vidyalaxmi",
+    "agency": "Department of Higher Education via banks (Vidya Lakshmi portal)",
+    "agency_short": "MoE",
+    "ministry": "Ministry of Education",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "education_loan",
+    "purpose": "Collateral-free, guarantor-free bank education loans for admission to top-ranked institutions; 75% credit guarantee up to ₹7.5 lakh and 3% interest subvention during moratorium on loans up to ₹10 lakh for family income up to ₹8 lakh.",
+    "amount_note_hi": "पूरी पाठ्यक्रम लागत; ₹10 लाख तक के ऋण पर सब्सिडी",
+    "rate_note_hi": "मोरेटोरियम के दौरान बैंक दर से 3% कम (आय ≤ ₹8 लाख)",
+    "tenure_note_hi": "15 वर्ष तक (IBA मॉडल)",
+    "moratorium_note_hi": "पाठ्यक्रम अवधि + 1 वर्ष",
+    "income_note_hi": "सब्सिडी के लिए ₹8 लाख; ऋण की कोई सीमा नहीं"
+  },
+  {
+    "name_hi": "केंद्रीय क्षेत्र ब्याज सब्सिडी (CSIS)",
+    "purpose_hi": "भारत में पढ़ने वाले ₹4.5 लाख तक पारिवारिक आय वाले विद्यार्थियों के ₹10 लाख तक के शिक्षा ऋण पर मोरेटोरियम अवधि का 100% ब्याज सरकार वहन करती है।",
+    "women_only": false,
+    "max_amount": 1000000,
+    "amount_note": "Subsidy on loans up to ₹10 lakh",
+    "rate_note": "Full interest during moratorium borne by Government",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Per bank loan",
+    "moratorium_note": "Course period + 1 year",
+    "income_ceiling": 450000,
+    "income_note": "Family income up to ₹4.5 lakh",
+    "share_note": "",
+    "apply_via": [
+      "Automatically through the lending bank",
+      "Vidya Lakshmi portal"
+    ],
+    "eligibility": [
+      "Professional / technical course in India at an accredited institution",
+      "One-time benefit"
+    ],
+    "documents": [
+      "Income certificate",
+      "Admission letter"
+    ],
+    "tags": [
+      "education",
+      "subsidy"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://www.education.gov.in/",
+    "confidence": "medium",
+    "aliases": [
+      "csis"
+    ],
+    "aliases_hi": [],
+    "id": "csis",
+    "name": "Central Sector Interest Subsidy (CSIS) on education loans",
+    "short": "CSIS interest subsidy",
+    "agency": "Department of Higher Education (Canara Bank nodal)",
+    "agency_short": "MoE",
+    "ministry": "Ministry of Education",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "interest_subsidy",
+    "purpose": "Government pays 100% of the interest during the moratorium on education loans up to ₹10 lakh for students with family income up to ₹4.5 lakh studying in India.",
+    "amount_note_hi": "₹10 लाख तक के ऋण पर सब्सिडी",
+    "rate_note_hi": "मोरेटोरियम का पूरा ब्याज सरकार वहन करती है",
+    "tenure_note_hi": "बैंक ऋण के अनुसार",
+    "moratorium_note_hi": "पाठ्यक्रम अवधि + 1 वर्ष",
+    "income_note_hi": "पारिवारिक आय ₹4.5 लाख तक"
+  },
+  {
+    "name_hi": "डॉ. अम्बेडकर विदेश अध्ययन ब्याज सब्सिडी (OBC/EBC)",
+    "purpose_hi": "विदेश में मास्टर्स या PhD करने वाले OBC / EBC विद्यार्थियों के ₹20 लाख तक के बैंक शिक्षा ऋण पर मोरेटोरियम अवधि की पूर्ण ब्याज सब्सिडी।",
+    "women_only": false,
+    "max_amount": 2000000,
+    "amount_note": "Subsidy on loans up to ₹20 lakh",
+    "rate_note": "Full moratorium interest borne by Government",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Per bank loan",
+    "moratorium_note": "Course period + 1 year",
+    "income_ceiling": 800000,
+    "income_note": "OBC: ₹8 lakh; EBC: ₹2.5 lakh",
+    "share_note": "",
+    "apply_via": [
+      "Through the lending bank (Canara Bank ACSIS portal)"
+    ],
+    "eligibility": [
+      "OBC certificate (non-creamy layer) or EBC income proof",
+      "Admission to Masters / PhD abroad"
+    ],
+    "documents": [
+      "OBC certificate",
+      "Income proof",
+      "Admission letter",
+      "Loan sanction"
+    ],
+    "tags": [
+      "education",
+      "abroad",
+      "subsidy"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://socialjustice.gov.in/schemes/11",
+    "confidence": "medium",
+    "aliases": [
+      "ambedkar subsidy",
+      "overseas subsidy"
+    ],
+    "aliases_hi": [],
+    "id": "dr_ambedkar_overseas",
+    "name": "Dr. Ambedkar Interest Subsidy for Overseas Studies (OBC/EBC)",
+    "short": "Dr Ambedkar overseas subsidy",
+    "agency": "Dept. of Social Justice & Empowerment (Canara Bank nodal)",
+    "agency_short": "MoSJE",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "OBC"
+    ],
+    "kind": "interest_subsidy",
+    "purpose": "Full interest subsidy during the moratorium on bank education loans (up to ₹20 lakh) for OBC / EBC students doing Masters or PhD abroad.",
+    "amount_note_hi": "₹20 लाख तक के ऋण पर सब्सिडी",
+    "rate_note_hi": "मोरेटोरियम का पूरा ब्याज सरकार वहन करती है",
+    "tenure_note_hi": "बैंक ऋण के अनुसार",
+    "moratorium_note_hi": "पाठ्यक्रम अवधि + 1 वर्ष",
+    "income_note_hi": "OBC: ₹8 लाख; EBC: ₹2.5 लाख"
+  },
+  {
+    "name_hi": "राष्ट्रीय विदेशी छात्रवृत्ति (SC)",
+    "purpose_hi": "विदेश में मास्टर्स / PhD में प्रवेश पाने वाले SC विद्यार्थियों के लिए पूर्ण छात्रवृत्ति (शुल्क + निर्वाह + हवाई किराया) — प्रति वर्ष 125 स्लॉट, 30% महिलाओं के लिए।",
+    "women_only": false,
+    "max_amount": null,
+    "amount_note": "Full tuition + maintenance allowance + contingency + air fare",
+    "rate_note": "Grant — nothing to repay",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Course duration",
+    "moratorium_note": "Not applicable",
+    "income_ceiling": 800000,
+    "income_note": "Family income up to ₹8 lakh",
+    "share_note": "",
+    "apply_via": [
+      "nosmsje.gov.in (two rounds a year)"
+    ],
+    "eligibility": [
+      "SC student, age ≤ 35, ≥ 60% in qualifying degree",
+      "Admission offer from a foreign university"
+    ],
+    "documents": [
+      "Caste certificate",
+      "Degree",
+      "Admission offer",
+      "Income certificate",
+      "Passport"
+    ],
+    "tags": [
+      "education",
+      "abroad",
+      "scholarship"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://nosmsje.gov.in/",
+    "confidence": "high",
+    "aliases": [
+      "nos",
+      "overseas scholarship"
+    ],
+    "aliases_hi": [
+      "विदेशी छात्रवृत्ति"
+    ],
+    "id": "nos_sc",
+    "name": "National Overseas Scholarship (SC)",
+    "short": "National Overseas Scholarship",
+    "agency": "Dept. of Social Justice & Empowerment",
+    "agency_short": "MoSJE",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "scholarship",
+    "purpose": "Full scholarship (tuition + maintenance + air fare) for SC students admitted to Masters / PhD abroad — 125 slots a year, 30% reserved for women.",
+    "amount_note_hi": "पूर्ण शुल्क + निर्वाह भत्ता + आकस्मिक व्यय + हवाई किराया",
+    "rate_note_hi": "अनुदान — कुछ भी लौटाना नहीं",
+    "tenure_note_hi": "पाठ्यक्रम अवधि",
+    "moratorium_note_hi": "लागू नहीं",
+    "income_note_hi": "पारिवारिक आय ₹8 लाख तक"
+  },
+  {
+    "name_hi": "विश्वास योजना — 5% ब्याज सब्सिडी",
+    "purpose_hi": "आय-अर्जक गतिविधियों के लिए SC / OBC व्यक्तियों (₹2 लाख तक) और SHG (₹4 लाख तक) के मानक बैंक ऋणों पर 5% वार्षिक ब्याज सब्सिडी।",
+    "women_only": false,
+    "max_amount": 400000,
+    "amount_note": "Individuals up to ₹2 lakh; SHGs up to ₹4 lakh",
+    "rate_note": "Effective rate = bank rate − 5%",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Per bank loan",
+    "moratorium_note": "Not applicable",
+    "income_ceiling": 300000,
+    "income_note": "Family income below ₹3 lakh (2021 FAQ)",
+    "share_note": "",
+    "apply_via": [
+      "Lending bank with VISVAS agreement",
+      "visvas.dosje.gov.in"
+    ],
+    "eligibility": [
+      "SC / OBC borrower with a standard (non-NPA) income-generating loan"
+    ],
+    "documents": [
+      "Caste certificate",
+      "Income certificate",
+      "Loan account details"
+    ],
+    "tags": [
+      "subsidy",
+      "micro"
+    ],
+    "core_scheme": "micro_finance",
+    "state": null,
+    "source_url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1678827",
+    "confidence": "high",
+    "aliases": [
+      "visvas"
+    ],
+    "aliases_hi": [
+      "विश्वास योजना"
+    ],
+    "id": "visvas",
+    "name": "VISVAS Yojana — 5% interest subvention",
+    "short": "VISVAS interest subvention",
+    "agency": "NSFDC (SC) / NBCFDC (OBC) with partner banks",
+    "agency_short": "NSFDC / NBCFDC",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC",
+      "OBC"
+    ],
+    "kind": "interest_subsidy",
+    "purpose": "5% per-annum interest subvention credited back on standard bank loans to SC / OBC individuals (up to ₹2 lakh) and SHGs (up to ₹4 lakh) for income-generating activities.",
+    "amount_note_hi": "व्यक्ति ₹2 लाख तक; SHG ₹4 लाख तक",
+    "rate_note_hi": "प्रभावी दर = बैंक दर − 5%",
+    "tenure_note_hi": "बैंक ऋण के अनुसार",
+    "moratorium_note_hi": "लागू नहीं",
+    "income_note_hi": "पारिवारिक आय ₹3 लाख से कम (2021 FAQ)"
+  },
+  {
+    "name_hi": "अनुसूचित जातियों हेतु क्रेडिट संवर्धन गारंटी योजना",
+    "purpose_hi": "51% से अधिक SC स्वामित्व वाले उद्यमों के ₹15 लाख से ₹5 करोड़ तक के बैंक ऋणों पर गारंटी (100% तक) — रियायती सीमाओं से आगे के SC उद्यमियों के लिए।",
+    "women_only": false,
+    "max_amount": 50000000,
+    "amount_note": "Loans ₹15 lakh – ₹5 crore",
+    "rate_note": "Bank rate; guarantee fee 0.2–0.75% paid by bank",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Up to 7 years",
+    "moratorium_note": "Per bank",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "",
+    "apply_via": [
+      "Through the lending bank (ifcicegssc.in)"
+    ],
+    "eligibility": [
+      "Company / firm / society with >51% SC shareholding, 6+ months old"
+    ],
+    "documents": [
+      "SC certificates of promoters",
+      "Incorporation documents",
+      "Bank sanction"
+    ],
+    "tags": [
+      "business",
+      "large",
+      "guarantee",
+      "no_income_cap"
+    ],
+    "core_scheme": "term_loan",
+    "state": null,
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2001753",
+    "confidence": "high",
+    "aliases": [
+      "cegssc"
+    ],
+    "aliases_hi": [],
+    "id": "cegssc",
+    "name": "Credit Enhancement Guarantee Scheme for SCs (CEGSSC)",
+    "short": "CEGSSC guarantee",
+    "agency": "IFCI Ltd via banks",
+    "agency_short": "IFCI",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "categories": [
+      "SC"
+    ],
+    "kind": "guarantee",
+    "purpose": "Guarantee cover (up to 100%) on bank loans of ₹15 lakh to ₹5 crore for enterprises with more than 51% SC ownership — for growth-stage SC entrepreneurs beyond concessional limits.",
+    "amount_note_hi": "₹15 लाख – ₹5 करोड़ के ऋण",
+    "rate_note_hi": "बैंक दर; 0.2–0.75% गारंटी शुल्क बैंक द्वारा देय",
+    "tenure_note_hi": "7 वर्ष तक",
+    "moratorium_note_hi": "बैंक के अनुसार",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "शिक्षा ऋण क्रेडिट गारंटी निधि योजना",
+    "purpose_hi": "बैंकों को ₹7.5 लाख तक के शिक्षा ऋण बिना गिरवी या तृतीय-पक्ष गारंटी के देने की सुविधा (75% गारंटी कवर), ब्याज आधार दर से अधिकतम 2% ऊपर।",
+    "women_only": false,
+    "max_amount": 750000,
+    "amount_note": "Loans up to ₹7.5 lakh",
+    "rate_note": "Bank rate capped at base rate / MCLR + 2%",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Up to 15 years",
+    "moratorium_note": "Course period + 1 year",
+    "income_ceiling": null,
+    "income_note": "No income ceiling",
+    "share_note": "",
+    "apply_via": [
+      "Automatic through the lending bank"
+    ],
+    "eligibility": [
+      "Education loan under the IBA model scheme without collateral"
+    ],
+    "documents": [
+      "As per bank education loan"
+    ],
+    "tags": [
+      "education",
+      "guarantee"
+    ],
+    "core_scheme": "educational_loan",
+    "state": null,
+    "source_url": "https://www.ncgtc.in/",
+    "confidence": "high",
+    "aliases": [
+      "cgfsel",
+      "cgfel"
+    ],
+    "aliases_hi": [],
+    "id": "cgfsel",
+    "name": "Credit Guarantee Fund Scheme for Education Loans (CGFSEL)",
+    "short": "CGFSEL guarantee",
+    "agency": "NCGTC via banks",
+    "agency_short": "NCGTC",
+    "ministry": "Ministry of Finance",
+    "categories": [
+      "ALL"
+    ],
+    "kind": "guarantee",
+    "purpose": "Lets banks give education loans up to ₹7.5 lakh without collateral or third-party guarantee (75% guarantee cover), with interest capped at 2% over base rate.",
+    "amount_note_hi": "₹7.5 लाख तक के ऋण",
+    "rate_note_hi": "बैंक दर, आधार दर / MCLR + 2% तक सीमित",
+    "tenure_note_hi": "15 वर्ष तक",
+    "moratorium_note_hi": "पाठ्यक्रम अवधि + 1 वर्ष",
+    "income_note_hi": "कोई आय सीमा नहीं"
+  },
+  {
+    "name_hi": "OSFDC — ओडिशा SC & ST विकास वित्त सहकारी निगम",
+    "purpose_hi": "ओडिशा में NSFDC, NSTFDC और NSKFDC ऋणों की राज्य चैनलाइज़िंग एजेंसी। गरीब SC परिवारों के लिए ₹50,000 तक (परिसंपत्ति लागत का 50%) सब्सिडी वाली बैंक-लिंक्ड आय-अर्जक योजनाएँ भी चलाती है।",
+    "women_only": false,
+    "max_amount": null,
+    "amount_note": "Subsidy up to ₹50,000 per individual / ₹1.25 lakh per SHG + bank loan",
+    "rate_note": "Concessional NSFDC / NSTFDC rates on channelised loans",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "Per corporation",
+    "moratorium_note": "Per corporation",
+    "income_ceiling": null,
+    "income_note": "₹5 lakh (NSFDC) / ₹3 lakh (NSTFDC) for channelised loans",
+    "share_note": "",
+    "apply_via": [
+      "OSFDC district offices / District Welfare Officer",
+      "PM-SURAJ portal"
+    ],
+    "eligibility": [
+      "SC / ST residents of Odisha"
+    ],
+    "documents": [
+      "Caste certificate (e-District Odisha)",
+      "Income certificate",
+      "Aadhaar",
+      "Bank account"
+    ],
+    "tags": [
+      "odisha",
+      "sca",
+      "subsidy"
+    ],
+    "core_scheme": null,
+    "state": "Odisha",
+    "source_url": "https://osfdc.gov.in/",
+    "confidence": "medium",
+    "aliases": [
+      "osfdc"
+    ],
+    "aliases_hi": [],
+    "id": "osfdc",
+    "name": "OSFDC — Odisha SC & ST Development Finance Co-operative Corporation",
+    "short": "OSFDC (Odisha SCA)",
+    "agency": "Government of Odisha, ST & SC Development Department",
+    "agency_short": "OSFDC",
+    "ministry": "Government of Odisha",
+    "categories": [
+      "SC",
+      "ST",
+      "SK"
+    ],
+    "kind": "channel_partner",
+    "purpose": "The State Channelising Agency for NSFDC, NSTFDC and NSKFDC loans in Odisha. Also runs bank-linked income-generating schemes with a subsidy of up to ₹50,000 (50% of asset cost) for poor SC families under SCA to SCSP.",
+    "amount_note_hi": "प्रति व्यक्ति ₹50,000 / प्रति SHG ₹1.25 लाख तक सब्सिडी + बैंक ऋण",
+    "rate_note_hi": "चैनलाइज़्ड ऋणों पर रियायती NSFDC / NSTFDC दरें",
+    "tenure_note_hi": "निगम के अनुसार",
+    "moratorium_note_hi": "निगम के अनुसार",
+    "income_note_hi": "चैनलाइज़्ड ऋणों के लिए ₹5 लाख (NSFDC) / ₹3 लाख (NSTFDC)"
+  },
+  {
+    "name_hi": "OBCFDCC — ओडिशा पिछड़ा वर्ग वित्त एवं विकास सहकारी निगम",
+    "purpose_hi": "राज्य चैनलाइज़िंग एजेंसी जो ओडिशा में SEBC / OBC और अल्पसंख्यक लाभार्थियों तक NBCFDC व्यक्तिगत एवं समूह ऋण योजनाएँ (और NMDFC योजनाएँ) पहुँचाती है। मुख्यालय: यूनिट-5, भुवनेश्वर।",
+    "women_only": false,
+    "max_amount": 2500000,
+    "amount_note": "As per NBCFDC: ₹25 lakh individual; ₹1.25 lakh per SHG member",
+    "rate_note": "7–8% p.a. (NBCFDC pattern)",
+    "rate_min": null,
+    "rate_max": null,
+    "tenure_note": "4–7 years",
+    "moratorium_note": "1 quarter",
+    "income_ceiling": 500000,
+    "income_note": "₹5 lakh (NBCFDC)",
+    "share_note": "",
+    "apply_via": [
+      "OBCFDCC head office (Bhubaneswar) / district offices",
+      "PM-SURAJ portal (select OBCFDCC)"
+    ],
+    "eligibility": [
+      "Odisha SEBC / OBC certificate holders"
+    ],
+    "documents": [
+      "OBC / SEBC certificate",
+      "Income certificate",
+      "Aadhaar",
+      "Project report"
+    ],
+    "tags": [
+      "odisha",
+      "sca"
+    ],
+    "core_scheme": null,
+    "state": "Odisha",
+    "source_url": "https://nbcfdc.gov.in/nbcfdc/web/en/sca",
+    "confidence": "medium",
+    "aliases": [
+      "obcfdcc"
+    ],
+    "aliases_hi": [],
+    "id": "obcfdcc",
+    "name": "OBCFDCC — Odisha Backward Classes Finance & Development Co-operative Corporation",
+    "short": "OBCFDCC (Odisha SCA)",
+    "agency": "Government of Odisha",
+    "agency_short": "OBCFDCC",
+    "ministry": "Government of Odisha",
+    "categories": [
+      "OBC",
+      "MINORITY"
+    ],
+    "kind": "channel_partner",
+    "purpose": "State Channelising Agency that routes NBCFDC Individual and Group Loan Schemes (and NMDFC schemes) to SEBC / OBC and minority beneficiaries in Odisha. Head office: Unit-5, Bhubaneswar.",
+    "amount_note_hi": "NBCFDC के अनुसार: व्यक्तिगत ₹25 लाख; प्रति SHG सदस्य ₹1.25 लाख",
+    "rate_note_hi": "7–8% प्रति वर्ष (NBCFDC पैटर्न)",
+    "tenure_note_hi": "4–7 वर्ष",
+    "moratorium_note_hi": "1 तिमाही",
+    "income_note_hi": "₹5 लाख (NBCFDC)"
+  },
+  {
+    "name_hi": "ओडिशा मिशन शक्ति — ब्याज-मुक्त महिला SHG ऋण",
+    "purpose_hi": "राज्य ब्याज सब्सिडी जो ओडिशा में महिला स्वयं सहायता समूहों के बैंक ऋण को समय पर चुकाने पर प्रभावी रूप से ब्याज-मुक्त (0%) बनाती है — प्रति समूह ₹10 लाख तक।",
+    "women_only": true,
+    "max_amount": 1000000,
+    "amount_note": "Up to ₹10 lakh per WSHG",
+    "rate_note": "0% effective on prompt repayment",
+    "rate_min": 0,
+    "rate_max": 0,
+    "tenure_note": "Per bank credit linkage",
+    "moratorium_note": "Per bank",
+    "income_ceiling": null,
+    "income_note": "No income ceiling (SHG-based)",
+    "share_note": "",
+    "apply_via": [
+      "Bank branch via SHG credit linkage",
+      "Mission Shakti BLIS portal"
+    ],
+    "eligibility": [
+      "Member of a Women SHG in Odisha"
+    ],
+    "documents": [
+      "SHG registration / bank account",
+      "Member KYC"
+    ],
+    "tags": [
+      "women",
+      "shg",
+      "odisha",
+      "micro"
+    ],
+    "core_scheme": "micro_finance",
+    "state": "Odisha",
+    "source_url": "https://missionshakti.odisha.gov.in/",
+    "confidence": "medium",
+    "aliases": [
+      "mission shakti",
+      "wshg"
+    ],
+    "aliases_hi": [
+      "मिशन शक्ति"
+    ],
+    "id": "mission_shakti_loan",
+    "name": "Odisha Mission Shakti — interest-free WSHG loans",
+    "short": "Mission Shakti WSHG loan",
+    "agency": "Department of Mission Shakti, Govt of Odisha via banks",
+    "agency_short": "Mission Shakti",
+    "ministry": "Government of Odisha",
+    "categories": [
+      "WOMEN"
+    ],
+    "kind": "micro_credit",
+    "purpose": "State interest subvention that makes bank loans to Women Self-Help Groups in Odisha effectively interest-free (0%) on timely repayment, up to ₹10 lakh per group.",
+    "amount_note_hi": "प्रति महिला SHG ₹10 लाख तक",
+    "rate_note_hi": "समय पर भुगतान पर प्रभावी 0%",
+    "tenure_note_hi": "बैंक क्रेडिट लिंकेज के अनुसार",
+    "moratorium_note_hi": "बैंक के अनुसार",
+    "income_note_hi": "कोई आय सीमा नहीं (SHG-आधारित)"
+  }
+]

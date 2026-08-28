@@ -1,0 +1,72 @@
+{
+  "500123456788": {
+    "name": "Sanjukta Behera",
+    "gender": "F",
+    "dob": "1994-03-12",
+    "mobile": "9437011001",
+    "state": "Odisha",
+    "district": "Cuttack",
+    "address": "Cuttack District, Odisha",
+    "note": "SC woman entrepreneur — Micro Finance demo"
+  },
+  "500234567892": {
+    "name": "Rakesh Naik",
+    "gender": "M",
+    "dob": "1990-07-25",
+    "mobile": "9437011002",
+    "state": "Odisha",
+    "district": "Keonjhar",
+    "address": "Keonjhar District, Odisha",
+    "note": "ST applicant — Term Loan demo"
+  },
+  "500345678906": {
+    "name": "Priyanka Sahoo",
+    "gender": "F",
+    "dob": "2003-11-02",
+    "mobile": "9437011003",
+    "state": "Odisha",
+    "district": "Bhadrak",
+    "address": "Bhadrak District, Odisha",
+    "note": "SEBC/OBC student — Education Loan demo"
+  },
+  "500456789015": {
+    "name": "Amit Mohanty",
+    "gender": "M",
+    "dob": "1988-01-19",
+    "mobile": "9437011004",
+    "state": "Odisha",
+    "district": "Khordha",
+    "address": "Khordha District, Odisha",
+    "note": "General category — routed to MUDRA / PMEGP"
+  },
+  "500567890127": {
+    "name": "Basanti Majhi",
+    "gender": "F",
+    "dob": "1985-09-08",
+    "mobile": "9437011005",
+    "state": "Odisha",
+    "district": "Jajpur",
+    "address": "Jajpur District, Odisha",
+    "note": "ST woman — AMSY demo"
+  },
+  "500678901238": {
+    "name": "Deepak Das",
+    "gender": "M",
+    "dob": "1996-05-30",
+    "mobile": "9437011006",
+    "state": "Odisha",
+    "district": "Jagatsinghpur",
+    "address": "Jagatsinghpur District, Odisha",
+    "note": "SC applicant — Term Loan (Suvidha) demo"
+  },
+  "500789012341": {
+    "name": "Nilima Jena",
+    "gender": "F",
+    "dob": "1999-12-14",
+    "mobile": "9437011007",
+    "state": "Odisha",
+    "district": "Kendrapara",
+    "address": "Kendrapara District, Odisha",
+    "note": "Aadhaar verified, but no caste certificate in DigiLocker — self-declaration path"
+  }
+}
