@@ -141,7 +141,7 @@ frontend/src/
   pages/                Landing, Login, Register, Dashboard, Assessment, Report, Profile
 ```
 
-## 7. Known limitations (say them before the judges do)
+## 7. Known limitations 
 
 * Partner coordinates, NPA and utilisation figures are synthetic; real deployment reads the corporations' MIS.
 * Identity verification is a sandbox; production requires AUA/KUA licensing and DigiLocker onboarding.
